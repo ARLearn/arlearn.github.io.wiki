@@ -29,7 +29,7 @@ Quite often new general items are being defined. Most used items (or messages) a
 
 The following general items were defined to meet the goals of various projects in which ARLearn is used
 * Info Screen
-* End Message
+* [End Message](https://github.com/ARLearn/java-beans/wiki/EndMessage)
 
 # API
 
