@@ -72,8 +72,17 @@ When loading a game, one should first retrieve all media files and cache them lo
 # Game File metadata
 
 Every GameFile defines 4 metadata fields
-* The path defines where the file can be retrieved on the server. For instance `/background` is to be concatinated with the base game url `http://streetlearn.appspot.com/game/620064` to `http://streetlearn.appspot.com/game/620064/background`  where the file can be downloaded.
+* The _path_ defines where the file can be retrieved on the server. For instance `/background` is to be concatinated with the base game url `http://streetlearn.appspot.com/game/620064` to `http://streetlearn.appspot.com/game/620064/background`  where the file can be downloaded. When building a local cache it is a good idea to maintain this folder structure on the mobile device, so that relative hyperlinks in the html files that constitute a general item, still work.
+* _id_: every game file has a unique identifier 
+* _size_ defines how big the file is in bytes
+* _md5Hash_ can be used to determine whether the file was updated on the server. A local file for which the hash differs from the server hash must be updated.
 
 # Game media
+
+Some paths are reserved and are used to build the game UI:
+* `/gameThumbnail` defines the game icon. When users search for games in the game library, this icon is used to graphically represent the game
+* `/gameSplashScreen` defines the splash screen of the game, shown when a users opens a game.
+* `/background` defines the background to be used when showing e.g. the message list to user
+* `/map.zip` enables caching map tiles. This enables offline usage of maps.
 
 # General item media
