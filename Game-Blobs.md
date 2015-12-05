@@ -4,6 +4,8 @@ Every game defines a media files (pictures, videos, audio files). Some of these 
 
 When loading a game, one should first retrieve all media files and cache them locally on the device
 
-**REST GET:** `myGames/gameContent/gameId/<gameId>`
-**Example invocation:** [myGames/gameContent/gameId/620064](http://streetlearn.appspot.com/network.html?path=myGames/gameContent/gameId/620064)
+**REST GET:** 
+`myGames/gameContent/gameId/<gameId>`
+**Example invocation:** 
+[myGames/gameContent/gameId/620064](http://streetlearn.appspot.com/network.html?path=myGames/gameContent/gameId/620064)
 
