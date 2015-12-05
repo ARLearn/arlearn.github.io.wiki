@@ -83,6 +83,14 @@ Some paths are reserved and are used to build the game UI:
 * `/gameThumbnail` defines the game icon. When users search for games in the game library, this icon is used to graphically represent the game
 * `/gameSplashScreen` defines the splash screen of the game, shown when a users opens a game.
 * `/background` defines the background to be used when showing e.g. the message list to user
+* `/gameMessagesHeader` defines the message headers, shown at the top in map view and in image view.
 * `/map.zip` enables caching map tiles. This enables offline usage of maps.
 
 # General item media
+
+General items paths start with `/generalItems/<generalItemId>`. The following general item files are reserved:
+* `/generalItems/<generalItemId>/video` defines the video file to be used by in a Video Object
+* `/generalItems/<generalItemId>/audio` defines the audio file to be used by in an Audio Object
+
+Apart from these reserved files users can define there own paths. A user can for instance define `/generalItems/<generalItemId>/myPicture.png` and then refer to this file in the rich text of a general item as follows:
+    <img src="generalItems/<generalItemId>/myPicture.png" />
