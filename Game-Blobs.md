@@ -93,4 +93,5 @@ General items paths start with `/generalItems/<generalItemId>`. The following ge
 * `/generalItems/<generalItemId>/audio` defines the audio file to be used by in an Audio Object
 
 Apart from these reserved files users can define there own paths. A user can for instance define `/generalItems/<generalItemId>/myPicture.png` and then refer to this file in the rich text of a general item as follows:
-    <img src="generalItems/<generalItemId>/myPicture.png" />
+    
+`<img src="generalItems/<generalItemId>/myPicture.png" />`
